@@ -55,13 +55,13 @@ Zoek naar "Docker Desktop" in je startmenu en open het.
 Een Dockerfile is een tekstbestand waarin staat hoe je een Docker image moet bouwen.
 Het bevat instructies zoals;
 
-welk besturingssysteem je gebruikt
+* welk besturingssysteem je gebruikt
 
-welk software je installeert
+* welk software je installeert
 
-welk bestanden je toevoegt
+* welk bestanden je toevoegt
 
-welk commando je app opstart
+* welk commando je app opstart
 
 De Dockerfile wordt dus kort gezegd gebruikt voor een eigen container-image te maken.
 
