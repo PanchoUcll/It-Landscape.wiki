@@ -39,7 +39,7 @@ Kubernetes: Een robot die jouw containers automatisch opstart, verdeelt en in de
 
  ga naar: https://www.docker.com/products/docker-desktop/
 
-of klik op de volgende link: https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module
+of klik op de volgende link (alleen als je bezit over een Windows AMD64: https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module
 
 ![Schermafbeelding 2025-05-27 214628](https://github.com/user-attachments/assets/424c6579-b5c7-401b-a005-87af17c2ca65)
 
