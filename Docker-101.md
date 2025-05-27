@@ -2,9 +2,13 @@
 Docker is een programma voor het bouwen, verzenden en draaien van applicaties in containers. In een container zit alles wat je software nodig heeft zoals: code, een bibliotheek, instellingen. Hierdoor ontstaat er:
 
 Portabiliteit: Containers werken overal (lokaal, server, cloud). 
+
 Consistentie: Het vermijd "het werkt op mijn machine" problemen.
+
 Efficiëntie: Gebruikt minder geheugen
+
 Isolatie: Containers starten snel, als er een probleem is beïnvloed dit de andere containers niet.
+
 
 # Waarom wordt Docker gebruikt?
 1.Consistente omgeving
