@@ -37,7 +37,7 @@ Kubernetes: Een robot die jouw containers automatisch opstart, verdeelt en in de
 
 # Installatie Docker
 
- 
+ ga naar: https://www.docker.com/products/docker-desktop/
 
 ![Schermafbeelding 2025-05-27 214628](https://github.com/user-attachments/assets/424c6579-b5c7-401b-a005-87af17c2ca65)
 
