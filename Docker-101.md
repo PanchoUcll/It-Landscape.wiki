@@ -43,12 +43,13 @@ of klik op de volgende link: https://desktop.docker.com/win/main/amd64/Docker%20
 
 ![Schermafbeelding 2025-05-27 214628](https://github.com/user-attachments/assets/424c6579-b5c7-401b-a005-87af17c2ca65)
 
-
-
-
-
 ![Schermafbeelding 2025-05-27 214644](https://github.com/user-attachments/assets/1e423c9e-aeca-4018-ad34-d751e37d7083)
 
 ![Schermafbeelding 2025-05-27 215122](https://github.com/user-attachments/assets/748ab1dd-7caf-4f74-a6e5-0e7fb5046f99)
+
+Als de installatie is gelukt klik op close.
+Docker voegt dingen toe aan je systeem die pas na een herstart werken.
+Zoek naar "Docker Desktop" in je startmenu en open het.
+
 
 
