@@ -23,6 +23,16 @@ Door snelle opstart en lage footprint kunnen duizenden containers tegelijk naast
 
 4. Microservices
 Je kunt één grote applicatie opsplitsen in kleinere onderdelen, elk in een eigen container. Dat maakt onderhoud en uitbreiding overzichtelijker.
+
+# Geschiedenis Docker
+In 2010 richtten Kamel Founadi, Solomon Hykes en Sebastien Pahl in Parijs het bedrijf dotCloud Inc. op. Ze werkten aan een platform om makkelijk applicaties in de cloud te draaien. Tijdens dat project bedachten ze een slimmere manier om software in containers te draaien.
+
+In 2013 maakten ze deze technologie open-source onder de naam Docker. Het doel was software makkelijk te verpakken zodat het overal hetzelfde draaide, van je laptop tot de cloud.
+
+Doordat Docker zo populair werd, veranderde dotCloud zijn naam naar Docker Inc. in 2013. Daarna groeide het snel, met samenwerkingen met grote Tech bedrijven zoals Microsoft, Google en Amazon.
+
+Vandaag de dag is Docker Inc. een standaardtool voor developers, vooral in combinatie met Kubernetes.
+Kubernetes: Een robot die jouw containers automatisch opstart, verdeelt en in de gaten houdt
  
 
 
