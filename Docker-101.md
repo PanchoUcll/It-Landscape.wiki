@@ -51,5 +51,19 @@ Als de installatie is gelukt klik op close.
 Docker voegt dingen toe aan je systeem die pas na een herstart werken.
 Zoek naar "Docker Desktop" in je startmenu en open het.
 
+# Wat is een Dockerfile?
+Een Dockerfile is een tekstbestand waarin staat hoe je een Docker image moet bouwen.
+Het bevat instructies zoals;
+
+welk besturingssysteem je gebruikt
+
+welk software je installeert
+
+welk bestanden je toevoegt
+
+welk commando je app opstart
+
+De Dockerfile wordt dus kort gezegd gebruikt voor een eigen container-image te maken.
+
 
 
