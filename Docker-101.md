@@ -45,6 +45,8 @@ of klik op de volgende link: https://desktop.docker.com/win/main/amd64/Docker%20
 
 ![Schermafbeelding 2025-05-27 214644](https://github.com/user-attachments/assets/1e423c9e-aeca-4018-ad34-d751e37d7083)
 
+dubbel klik op het gedownloade bestand
+
 ![Schermafbeelding 2025-05-27 215122](https://github.com/user-attachments/assets/748ab1dd-7caf-4f74-a6e5-0e7fb5046f99)
 
 Als de installatie is gelukt klik op close.
