@@ -32,6 +32,7 @@ In 2013 maakten ze deze technologie open-source onder de naam Docker. Het doel w
 Doordat Docker zo populair werd, veranderde dotCloud zijn naam naar Docker Inc. in 2013. Daarna groeide het snel, met samenwerkingen met grote Tech bedrijven zoals Microsoft, Google en Amazon.
 
 Vandaag de dag is Docker Inc. een standaardtool voor developers, vooral in combinatie met Kubernetes.
+
 Kubernetes: Een robot die jouw containers automatisch opstart, verdeelt en in de gaten houdt
  
 
