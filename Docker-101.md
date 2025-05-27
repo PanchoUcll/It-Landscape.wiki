@@ -34,6 +34,16 @@ Doordat Docker zo populair werd, veranderde dotCloud zijn naam naar Docker Inc. 
 Vandaag de dag is Docker Inc. een standaardtool voor developers, vooral in combinatie met Kubernetes.
 
 Kubernetes: Een robot die jouw containers automatisch opstart, verdeelt en in de gaten houdt
+
+# Installatie Docker
+
  
+![Schermafbeelding 2025-05-27 214628](https://github.com/user-attachments/assets/fe6c4afa-84b6-466f-9787-b72886c9b657)
+![Schermafbeelding 2025-05-27 215122](https://github.com/user-attachments/assets/e6a1e035-58e8-40d7-a658-e7a58ee60048)
+![Schermafbeelding 2025-05-27 215037](https://github.com/user-attachments/assets/489a90ae-f85a-4530-9247-a4a674555ba5)
+![Schermafbeelding 2025-05-27 214910](https://github.com/user-attachments/assets/4bae9937-ab14-469e-875c-4883ff3d190d)
+![Schermafbeelding 2025-05-27 214644](https://github.com/user-attachments/assets/aa6d911d-0414-45fd-bf33-76ca87a94fe9)
+![Schermafbeelding 2025-05-27 214628](https://github.com/user-attachments/assets/88dcac5d-c50f-46cb-9116-ae7cdda3ba15)
+
 
 
