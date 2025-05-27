@@ -39,7 +39,7 @@ Kubernetes: Een robot die jouw containers automatisch opstart, verdeelt en in de
 
  ga naar: https://www.docker.com/products/docker-desktop/
 
-of klik op de volgende link (alleen als je bezit over een Windows AMD64: https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module
+of klik op de volgende link (alleen als je bezit over een Windows AMD64): https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module
 
 ![Schermafbeelding 2025-05-27 214628](https://github.com/user-attachments/assets/424c6579-b5c7-401b-a005-87af17c2ca65)
 
@@ -55,7 +55,7 @@ Zoek naar "Docker Desktop" in je startmenu en open het.
 
 # Wat is een Dockerfile?
 Een Dockerfile is een tekstbestand waarin staat hoe je een Docker image moet bouwen.
-Het bevat instructies zoals;
+Het bevat instructies zoals:
 
 * welk besturingssysteem je gebruikt
 
@@ -66,6 +66,18 @@ Het bevat instructies zoals;
 * welk commando je app opstart
 
 De Dockerfile wordt dus kort gezegd gebruikt voor een eigen container-image te maken.
+
+# Wat is een Docker Compose?
+Docker Compose is een tool waarmee je meerdere containers tegelijk kunt opstarten met één configuratiebestand (docker-compose.yml). Ipv alles apart op te starten kan je nu met Docker Compose alles in één keer opstarten.
+
+Docker Compose is ideaal voor:
+
+* Meerdere containers die samenwerken
+
+* Testomgeving
+ 
+* Lokale ontwikkeling 
+
 
 
 
