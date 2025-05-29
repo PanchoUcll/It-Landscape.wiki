@@ -9,6 +9,21 @@ Ik koos voor Drupal omdat deze als eerste stond gedocumenteerd in Toledo.
 
 * Thema's: Thema's bepalen de visuele stijl van u website
 
-* Block & Regions: De layout bouw je op met blokken die je in vaste zones plaatst
+* Block & Regions: Content kan ik blocks geplaatst worden en worden weergegeven in regions van je thema
+
+* Vieuw: Krachtige tool om lijsten van content te maken
+
+* Achterliggende programmeertaal: Drupal is geschreven in PHP
+
+# Bekende websites die Drupal gebruiken
+
+* Nasa website: https://www.nasa.gov/
+
+* Vlaamse Overheid: https://www.vlaanderen.be/
+
+* Universiteiten (Harvard): https://www.harvard.edu/
+
+* NGO's: https://www.unicef.be/nl
+
 
 
