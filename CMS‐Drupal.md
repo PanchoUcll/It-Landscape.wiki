@@ -40,15 +40,15 @@ maak een nieuwe bestand aan in je projectmap: docker-compose.yml en plak onderst
 
 ![Schermafbeelding 2025-05-29 195439](https://github.com/user-attachments/assets/59e2bb88-1ccf-44f0-af3e-7e834f77cb39)
 
-Drupal: Draait Drupal 10-container
+* Drupal: Draait Drupal 10-container
 
-ports: Toegankelijk op http://localhost:8080/
+* ports: Toegankelijk op http://localhost:8080/
 
-db: Draait een MariaDB 10.6-container als database
+* db: Draait een MariaDB 10.6-container als database
 
-depends_on: Zorgt dat Drupal pas start nadat de database klaar is
+* depends_on: Zorgt dat Drupal pas start nadat de database klaar is
 
-volumes: Zorgt dat data bewaard blijft, zelfs bij herstart
+* volumes: Zorgt dat data bewaard blijft, zelfs bij herstart
 
 
 3. Start je omgeving
