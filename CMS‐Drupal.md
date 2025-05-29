@@ -64,4 +64,10 @@ docker-compose up -d
 
 ![Schermafbeelding 2025-05-29 204422](https://github.com/user-attachments/assets/8cb37662-5025-49ee-9a59-89d4bfbd3067)
 
+4. Drupal Setup Voltooien
+
+open je browser en ga naar http://localhost:8080/
+
+doorloop de Drupal-installatie
+
 
