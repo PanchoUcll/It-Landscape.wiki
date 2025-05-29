@@ -68,11 +68,22 @@ docker-compose up -d
 
 open je browser en ga naar http://localhost:8080/
 
-doorloop de Drupal-installatie
+## Doorloop de Drupal-installatie
 
+Taal kiezen: Hier kies je een taal naar keuze.
+
+Profiel kiezen: Kies meestal STANDAARD als je nieuw bent.
+
+Vereiste controle: Drupal checkt nu of alles goed is ingesteld op de server
+
+Database instellen: 
 ![Schermafbeelding 2025-05-29 204525](https://github.com/user-attachments/assets/ee24c16b-d22b-4c1e-8da6-cfb1471a4749)
+
+Website instellen:
 
 ![Schermafbeelding 2025-05-29 204911](https://github.com/user-attachments/assets/1d01ac8b-4423-4e1e-9bd3-59bc029aa2b2)
 
+
+Installatie voltooid
 ![Schermafbeelding 2025-05-29 204938](https://github.com/user-attachments/assets/94b1d5a9-f4af-42c8-9052-6005e46f4acd)
 
