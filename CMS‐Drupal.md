@@ -25,5 +25,30 @@ Ik koos voor Drupal omdat deze als eerste stond gedocumenteerd in Toledo.
 
 * NGO's: https://www.unicef.be/nl
 
+# Installatiegids Dupal in Docker Inc.
+Benodigdheden: https://www.docker.com/products/docker-desktop/ en https://code.visualstudio.com/
+
+1. Projectmap aanmaken
+Open Visual Studio Code maak een nieuwe map aan met de naam druppal-docker en open die map via VS Code
+
+![Schermafbeelding 2025-05-29 195129](https://github.com/user-attachments/assets/155ea576-a063-4858-a95b-83d163e8e04f)
+
+2. Docker Compose-bestand aanmaken
+maak een nieuwe bestand aan in je projectmap: docker-compose.yml en plak onderstaande inhoud in het bestand 
+
+![Schermafbeelding 2025-05-29 195439](https://github.com/user-attachments/assets/59e2bb88-1ccf-44f0-af3e-7e834f77cb39)
+
+Drupal: Draait Drupal 10-container
+
+ports: Toegankelijk op http://localhost:8080/
+
+db: Draait een MariaDB 10.6-container als database
+
+depends_on: Zorgt dat Drupal pas start nadat de database klaar is
+
+volumes: Zorgt dat data bewaard blijft, zelfs bij herstart
+
+
+
 
 
