@@ -50,6 +50,7 @@ depends_on: Zorgt dat Drupal pas start nadat de database klaar is
 
 volumes: Zorgt dat data bewaard blijft, zelfs bij herstart
 
+
 3. Start je omgeving
 
 Open de terminal in VS Code.
