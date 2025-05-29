@@ -48,7 +48,16 @@ depends_on: Zorgt dat Drupal pas start nadat de database klaar is
 
 volumes: Zorgt dat data bewaard blijft, zelfs bij herstart
 
+3. Start je omgeving
+Open de terminal in VS Code.
+
+![Schermafbeelding 2025-05-29 211445](https://github.com/user-attachments/assets/42652a62-b8f2-4228-9c3c-e90b75adc757)
+
+vervolgens start je de containers: 
+docker-compose up -d
 
 
+
+![Schermafbeelding 2025-05-29 204422](https://github.com/user-attachments/assets/8cb37662-5025-49ee-9a59-89d4bfbd3067)
 
 
