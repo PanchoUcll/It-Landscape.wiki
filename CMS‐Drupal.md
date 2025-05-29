@@ -79,12 +79,12 @@ open je browser en ga naar http://localhost:8080/
 4. Database instellen: 
 ![Schermafbeelding 2025-05-29 204525](https://github.com/user-attachments/assets/ee24c16b-d22b-4c1e-8da6-cfb1471a4749)
 
-5. Website instellen:
+5,6 en 7. Website instellen:
 
 ![Schermafbeelding 2025-05-29 204911](https://github.com/user-attachments/assets/1d01ac8b-4423-4e1e-9bd3-59bc029aa2b2)
 
 
-6. Installatie voltooid
+8. Installatie voltooid
 
 ![Schermafbeelding 2025-05-29 204938](https://github.com/user-attachments/assets/94b1d5a9-f4af-42c8-9052-6005e46f4acd)
 
