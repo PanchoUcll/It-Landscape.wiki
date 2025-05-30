@@ -28,11 +28,11 @@ Vervolgens maak je een yml file aan (docker-compose.yml)
 
 ![Schermafbeelding 2025-05-31 001107](https://github.com/user-attachments/assets/9699a071-ffae-4101-9728-cf192c16638a)
 
-Start MongoDB met het commando "docker-compose up-d
+Start MongoDB met het commando "docker-compose up-d"
 
 ![Schermafbeelding 2025-05-30 222950](https://github.com/user-attachments/assets/063e7fd7-5ce4-4fec-bbbd-dd6628818193)
 
-
+Nu heb je een werkende Mongo Express omgeving, verbonden met je mongoDB container. Deze kan je terugvinden op je localhost:8081
 
 http://localhost:8081/
 
