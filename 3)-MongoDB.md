@@ -17,7 +17,7 @@ In tegenstelling tot traditionele databases gebruikt MongoDB een flexibele datas
 * Iot gegevensopslag 
 * Mobiele en webapplicaties met verandelijke data
 
-# Installatie en Beheer
+# Installatie
 
 Maak een Folder aan (docker-DB)
 
@@ -38,5 +38,9 @@ http://localhost:8081/
 
 
 ![Schermafbeelding 2025-05-30 222847](https://github.com/user-attachments/assets/b53a1579-5b37-43c7-b0d9-1fa15e35cea9)
+
+# Beheer
+
+
 
 
