@@ -88,3 +88,19 @@ open je browser en ga naar http://localhost:8080/
 
 ![Schermafbeelding 2025-05-29 204938](https://github.com/user-attachments/assets/94b1d5a9-f4af-42c8-9052-6005e46f4acd)
 
+
+# CV pagina aanmaken
+
+Ik begon met het raadplegen van de introductiepagina van Drupal. Deze biedt drie duidelijke stappen om aan de slag te kunnen gaan. Ik koos voor puntje twee "Inhoud maken".
+
+![Schermafbeelding 2025-05-29 205051](https://github.com/user-attachments/assets/576769e6-208f-4225-ae96-229112eb424a)
+
+![Schermafbeelding 2025-05-29 205518](https://github.com/user-attachments/assets/ed7fbaf8-e3ee-4589-89b5-b6cd4f8f3882)
+
+Vervolgens ging ik in het beheermenu naar het onderdeel structuur om inhoudstypes toe te voegen. Hier krijg je toegang tot: blokindeling, bloktypes, contactformulier, inhoudstypen, menu's.
+
+
+![Schermafbeelding 2025-05-29 220721](https://github.com/user-attachments/assets/4be50239-2df1-4f99-adf6-b3faa5fa9e90)
+
+In het beheeronderdeel structuur selecteerde ik inhoudstypen. Hiermee kun je nieuwe inhoudstypes zoals een cv-pagina aanmaken.
+
