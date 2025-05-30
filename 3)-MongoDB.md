@@ -19,13 +19,20 @@ In tegenstelling tot traditionele databases gebruikt MongoDB een flexibele datas
 
 # Installatie en Beheer
 
+Maak een Folder aan (docker-DB)
+
 ![Schermafbeelding 2025-05-31 001018](https://github.com/user-attachments/assets/0a75a6d3-e3b0-44d1-a452-4f6a6e0b1291)
+
+Vervolgens maak je een yml file aan (docker-compose.yml)
 
 
 ![Schermafbeelding 2025-05-31 001107](https://github.com/user-attachments/assets/9699a071-ffae-4101-9728-cf192c16638a)
 
+Start MongoDB met het commando "docker-compose up-d
 
 ![Schermafbeelding 2025-05-30 222950](https://github.com/user-attachments/assets/063e7fd7-5ce4-4fec-bbbd-dd6628818193)
+
+
 
 http://localhost:8081/
 
