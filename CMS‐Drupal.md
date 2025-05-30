@@ -104,6 +104,8 @@ In het beheeronderdeel structuur selecteerde ik inhoudstypen. Hiermee kun je nie
 
 ![Schermafbeelding 2025-05-29 220721](https://github.com/user-attachments/assets/4be50239-2df1-4f99-adf6-b3faa5fa9e90)
 
+Tot slot heb ik inhoud toegevoegd op basis van het aangemaakte inhoudstype. Hierin heb ik mijn persoonlijke gegevens, naam, adres, telefoonnummer, geboortedatum en e-mail weergegeven.
+
 
 
 
