@@ -16,3 +16,18 @@ In tegenstelling tot traditionele databases gebruikt MongoDB een flexibele datas
 * CMS
 * Iot gegevensopslag 
 * Mobiele en webapplicaties met verandelijke data
+
+![Schermafbeelding 2025-05-31 001018](https://github.com/user-attachments/assets/0a75a6d3-e3b0-44d1-a452-4f6a6e0b1291)
+
+
+![Schermafbeelding 2025-05-31 001107](https://github.com/user-attachments/assets/9699a071-ffae-4101-9728-cf192c16638a)
+
+
+![Schermafbeelding 2025-05-30 222950](https://github.com/user-attachments/assets/063e7fd7-5ce4-4fec-bbbd-dd6628818193)
+
+http://localhost:8081/
+
+
+![Schermafbeelding 2025-05-30 222847](https://github.com/user-attachments/assets/b53a1579-5b37-43c7-b0d9-1fa15e35cea9)
+
+
