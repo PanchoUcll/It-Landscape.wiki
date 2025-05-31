@@ -14,7 +14,7 @@ CD gaat automatisch publiceren of deployen van je app bv via Docker.
 
 Ik begon met het downloaden van de officiële Docker voorbeeldapplicatie.
 
-*git clone https://github.com/PanchoUcll/docker-ci-cd.git
+* git clone https://github.com/PanchoUcll/docker-ci-cd.git
 
 (ik maakte in het begin een fout door geen naam op te geven bij het toevoegen van de remote)
 
