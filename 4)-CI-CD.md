@@ -43,5 +43,8 @@ Ten slotte pushde ik alles naar Github
 
 
 
+![Schermafbeelding 2025-05-31 152528](https://github.com/user-attachments/assets/7fc6d72b-c983-404d-b7aa-c33eeac212df)
+
+
 
 
