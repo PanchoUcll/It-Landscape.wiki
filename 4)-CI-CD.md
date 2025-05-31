@@ -12,11 +12,11 @@ CD gaat automatisch publiceren of deployen van je app bv via Docker.
 
 #  Het opzetten van een CI/CD pipeline
 
-Ik begon eerst met de officiële Docker voorbeeldapplicatie te downloaden van Github.
+Ik begon met het downloaden van de officiële Docker voorbeeldapplicatie.
 
 *git clone https://github.com/PanchoUcll/docker-ci-cd.git
 
-(ik maakte in het begin een fout, ik moest eerst een naam gegeven hebben aan de remote)
+(ik maakte in het begin een fout door geen naam op te geven bij het toevoegen van de remote)
 
 Vervolgens navigeerde ik naar de juiste map waar de applicatie staat.
 
